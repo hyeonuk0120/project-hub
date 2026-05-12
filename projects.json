@@ -1,0 +1,158 @@
+{
+  "lastUpdated": "2026-05-12",
+  "projects": [
+    {
+      "id": "powerlink",
+      "emoji": "📡",
+      "title": "파워링크 관리 (rank-tracker)",
+      "status": "urgent",
+      "statusLabel": "🔴 긴급",
+      "priority": 1,
+      "progress": 75,
+      "color": "#06d6a0",
+      "desc": "Go 기반 rank-tracker 운영 중. 썬팅 그룹 미생성, 랩핑·외형복원 입찰가 미조정.",
+      "open": [
+        "SA 콘솔 → 썬팅 광고그룹 생성 → keywords.go GroupID 교체",
+        "랩핑·PPF 입찰가 640원 상향",
+        "외형복원 입찰가 700원 상향"
+      ],
+      "done": [
+        "검색량 0 키워드 11개 삭제",
+        "썬팅 키워드 4개 추가 (210건)",
+        "1·2위 -100원 자동 감액 로직 적용",
+        "report.html 그룹 카드·미노출 테이블 업데이트"
+      ],
+      "files": [
+        "~/HUS/seoul-carcare/naver_ad/rank-tracker/keywords.go",
+        "~/HUS/seoul-carcare/naver_ad/rank-tracker/main.go"
+      ]
+    },
+    {
+      "id": "blog-seo",
+      "emoji": "✍️",
+      "title": "인천미래 블로그 SEO & 키워드 분석",
+      "status": "urgent",
+      "statusLabel": "🔴 긴급",
+      "priority": 2,
+      "progress": 60,
+      "color": "#ff6b6b",
+      "desc": "5월 초안 8편 완성·발행 대기. 썬팅·스팀세차 상위 5위 전부 잡블로그 → 즉시 1위 가능.",
+      "open": [
+        "썬팅학원 포스팅 발행 (화요일)",
+        "스팀세차창업교육 포스팅 발행 (금요일)",
+        "블로그 상·하단 카카오채널 CTA 삽입",
+        "6월 초안 작성 시작"
+      ],
+      "done": [
+        "3개월 발행 계획 수립 (5·6·7월 각 8편)",
+        "M자비스 실데이터 키워드 정리 완료",
+        "5월 초안 8편 전체 작성 완료",
+        "키워드 분석 보고서 완성"
+      ],
+      "files": [
+        "~/HUS/블로그/인천미래자동차관리학원/02_3개월발행계획.md",
+        "~/HUS/블로그/인천미래자동차관리학원/2026-05/초안/ (8편)"
+      ]
+    },
+    {
+      "id": "homepage",
+      "emoji": "🌐",
+      "title": "인천미래 홈페이지 수정",
+      "status": "ongoing",
+      "statusLabel": "🟡 진행중",
+      "priority": 3,
+      "progress": 70,
+      "color": "#6c8eff",
+      "desc": "v14까지 버전 개발 중. 최종 버전 확정·배포 남음.",
+      "open": [
+        "최종 버전 확정 및 실서버 배포",
+        "모바일 반응형 최종 점검",
+        "SEO 메타태그(title·og) 삽입 확인"
+      ],
+      "done": [
+        "v14 버전까지 디자인 개발"
+      ],
+      "files": [
+        "~/HUS/seoul-carcare/index.html (최신: v14.html)",
+        "~/HUS/seoul-carcare/style.css / script.js"
+      ]
+    },
+    {
+      "id": "blog-auto",
+      "emoji": "🤖",
+      "title": "인천미래 블로그 자동화 시스템",
+      "status": "pending",
+      "statusLabel": "⚪ 준비중",
+      "priority": 4,
+      "progress": 80,
+      "color": "#ff9f43",
+      "desc": "Claude API → 초안 생성 → 네이버 블로그 임시저장 → macOS 알림. Hermes cron 화/금 10시 예정.",
+      "open": [
+        "setup_login.py 실행 → 쿠키 저장",
+        "Anthropic API 크레딧 충전",
+        "run.py 수동 테스트",
+        "Hermes cron 화/금 10시 스케줄 등록"
+      ],
+      "done": [
+        "generator.py (Claude API 초안 생성) 완성",
+        "naver_post.py (블로그 임시저장) 완성",
+        "run.py 메인 실행 스크립트 완성",
+        ".env 환경변수 설정 완료"
+      ],
+      "files": [
+        "~/HUS/블로그/인천미래자동차관리학원/auto/"
+      ]
+    },
+    {
+      "id": "cafe-jobs",
+      "emoji": "📢",
+      "title": "네이버 카페 채용공고 자동화",
+      "status": "pending",
+      "statusLabel": "⚪ 준비중",
+      "priority": 5,
+      "progress": 65,
+      "color": "#ffd166",
+      "desc": "자동차 관련 채용정보 수집(scraper.py) → 네이버 카페 OG링크 방식 게시.",
+      "open": [
+        "scraper.py 실행 테스트",
+        "naver_poster.py 카페 게시 테스트",
+        "cron 자동화 스케줄 설정"
+      ],
+      "done": [
+        "scraper.py 완성",
+        "naver_poster.py OG링크 방식 완성"
+      ],
+      "files": [
+        "~/HUS/카페/채용공고/scraper.py",
+        "~/HUS/카페/채용공고/naver_poster.py"
+      ]
+    },
+    {
+      "id": "seoul-carcare",
+      "emoji": "🏙️",
+      "title": "서울카케어 개원 기획",
+      "status": "pending",
+      "statusLabel": "⚪ 준비중",
+      "priority": 6,
+      "progress": 30,
+      "color": "#a78bfa",
+      "desc": "전국 4개 학원 분석 완료. 은평구 개원, 2027년 1월 개강 목표. Phase 0 실행 필요.",
+      "open": [
+        "강사 2인 선확보 (2026년 6월 계약 목표)",
+        "은평구 시설 확보",
+        "홈페이지 도메인 선점 + 블로그 개설",
+        "'서울 국비 카케어' 블로그 키워드 선점"
+      ],
+      "done": [
+        "전국 4개 학원 장단점·전망 분석 완료",
+        "통합전략분석서 1개로 통합",
+        "HRD-Net 인가 절차·로드맵 수립",
+        "PPT 최종본 완성"
+      ],
+      "files": [
+        "~/HUS/seoul-carcare/카케어학원_통합전략분석.md",
+        "~/HUS/seoul-carcare/PPT디자인/서울카케어학원_PPT_최종.pptx"
+      ]
+    }
+  ]
+}
